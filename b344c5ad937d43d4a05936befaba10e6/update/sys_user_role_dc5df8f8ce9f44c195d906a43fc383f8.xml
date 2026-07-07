@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_user_role">
+  <sys_user_role action="INSERT_OR_UPDATE">
+    <sys_id>dc5df8f8ce9f44c195d906a43fc383f8</sys_id>
+    <sys_scope display_value="x_2022283_aiops_0">b344c5ad937d43d4a05936befaba10e6</sys_scope>
+    <sys_update_name>sys_user_role_dc5df8f8ce9f44c195d906a43fc383f8</sys_update_name>
+    <assignable_by/>
+    <can_delegate>true</can_delegate>
+    <description>Full access to AIOps Command Center — configure agents, playbooks, rules, and all data</description>
+    <elevated_privilege>false</elevated_privilege>
+    <grantable>true</grantable>
+    <name>x_2022283_aiops_0.admin</name>
+    <scoped_admin>false</scoped_admin>
+    <suffix>admin</suffix>
+  </sys_user_role>
+</record_update>
