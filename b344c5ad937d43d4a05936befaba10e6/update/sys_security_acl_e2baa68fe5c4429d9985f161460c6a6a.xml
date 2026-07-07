@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_security_acl">
+  <sys_security_acl action="INSERT_OR_UPDATE">
+    <sys_id>e2baa68fe5c4429d9985f161460c6a6a</sys_id>
+    <sys_scope display_value="x_2022283_aiops_0">b344c5ad937d43d4a05936befaba10e6</sys_scope>
+    <sys_update_name>sys_security_acl_e2baa68fe5c4429d9985f161460c6a6a</sys_update_name>
+    <active>true</active>
+    <admin_overrides>true</admin_overrides>
+    <advanced>false</advanced>
+    <applies_to/>
+    <condition/>
+    <decision_type>allow</decision_type>
+    <description/>
+    <local_or_existing>Local</local_or_existing>
+    <name>x_2022283_aiops_0_correlation_rule</name>
+    <operation>read</operation>
+    <script/>
+    <security_attribute/>
+    <type>record</type>
+  </sys_security_acl>
+</record_update>

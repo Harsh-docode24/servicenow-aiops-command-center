@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_documentation">
+  <sys_documentation action="INSERT_OR_UPDATE">
+    <sys_id>7db6ec728ce245ce98f864507bff5f2d</sys_id>
+    <sys_scope display_value="x_2022283_aiops_0">b344c5ad937d43d4a05936befaba10e6</sys_scope>
+    <sys_update_name>sys_documentation_x_2022283_aiops_0_correlation_rule_rule_name_en</sys_update_name>
+    <element>rule_name</element>
+    <help/>
+    <hint>A unique name for this correlation rule (e.g., Same CI within 5 minutes)</hint>
+    <label>Rule Name</label>
+    <language>en</language>
+    <name>x_2022283_aiops_0_correlation_rule</name>
+    <plural/>
+    <url/>
+    <url_target/>
+  </sys_documentation>
+</record_update>

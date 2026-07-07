@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_app_module">
+  <sys_app_module action="INSERT_OR_UPDATE">
+    <sys_id>d5868765d37e44429b3af89604ecf66e</sys_id>
+    <sys_scope display_value="x_2022283_aiops_0">b344c5ad937d43d4a05936befaba10e6</sys_scope>
+    <sys_update_name>sys_app_module_d5868765d37e44429b3af89604ecf66e</sys_update_name>
+    <active>true</active>
+    <application>d557c7369baa4778b46aa7584b097ea7</application>
+    <hint>Create a new Correlation Rule</hint>
+    <link_type>NEW</link_type>
+    <name>x_2022283_aiops_0_correlation_rule</name>
+    <order>200</order>
+    <roles>x_2022283_aiops_0.correlation_rule_admin</roles>
+    <title>Create New</title>
+  </sys_app_module>
+</record_update>

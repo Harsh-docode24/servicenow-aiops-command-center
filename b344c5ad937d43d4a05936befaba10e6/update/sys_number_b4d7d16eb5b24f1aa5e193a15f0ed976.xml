@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_number">
+  <sys_number action="INSERT_OR_UPDATE">
+    <sys_id>b4d7d16eb5b24f1aa5e193a15f0ed976</sys_id>
+    <sys_scope display_value="x_2022283_aiops_0">b344c5ad937d43d4a05936befaba10e6</sys_scope>
+    <sys_update_name>sys_number_b4d7d16eb5b24f1aa5e193a15f0ed976</sys_update_name>
+    <category>x_2022283_aiops_0_correlation_rule</category>
+    <maximum_digits>7</maximum_digits>
+    <number>1000</number>
+    <prefix>CRL</prefix>
+  </sys_number>
+</record_update>

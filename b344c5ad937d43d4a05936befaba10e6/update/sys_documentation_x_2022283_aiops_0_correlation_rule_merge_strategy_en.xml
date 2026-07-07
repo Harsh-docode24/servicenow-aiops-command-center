@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_documentation">
+  <sys_documentation action="INSERT_OR_UPDATE">
+    <sys_id>a724b14d54384904a8674179c9822b8b</sys_id>
+    <sys_scope display_value="x_2022283_aiops_0">b344c5ad937d43d4a05936befaba10e6</sys_scope>
+    <sys_update_name>sys_documentation_x_2022283_aiops_0_correlation_rule_merge_strategy_en</sys_update_name>
+    <element>merge_strategy</element>
+    <help/>
+    <hint>How to handle correlated events — group them, count them, or create a single incident</hint>
+    <label>Merge Strategy</label>
+    <language>en</language>
+    <name>x_2022283_aiops_0_correlation_rule</name>
+    <plural/>
+    <url/>
+    <url_target/>
+  </sys_documentation>
+</record_update>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_documentation">
+  <sys_documentation action="INSERT_OR_UPDATE">
+    <sys_id>829f1ed127924c4aa5b9c294ed43b457</sys_id>
+    <sys_scope display_value="x_2022283_aiops_0">b344c5ad937d43d4a05936befaba10e6</sys_scope>
+    <sys_update_name>sys_documentation_x_2022283_aiops_0_correlation_rule_description_en</sys_update_name>
+    <element>description</element>
+    <help/>
+    <hint>Explain what this rule does and when events should be correlated</hint>
+    <label>Description</label>
+    <language>en</language>
+    <name>x_2022283_aiops_0_correlation_rule</name>
+    <plural/>
+    <url/>
+    <url_target/>
+  </sys_documentation>
+</record_update>

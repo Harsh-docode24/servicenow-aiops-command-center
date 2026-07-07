@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_documentation">
+  <sys_documentation action="INSERT_OR_UPDATE">
+    <sys_id>ef78d5f582564010bde469e4ffaa6921</sys_id>
+    <sys_scope display_value="x_2022283_aiops_0">b344c5ad937d43d4a05936befaba10e6</sys_scope>
+    <sys_update_name>sys_documentation_x_2022283_aiops_0_correlation_rule_priority_en</sys_update_name>
+    <element>priority</element>
+    <help/>
+    <hint>Rule evaluation priority — lower number means higher priority (evaluated first)</hint>
+    <label>Priority</label>
+    <language>en</language>
+    <name>x_2022283_aiops_0_correlation_rule</name>
+    <plural/>
+    <url/>
+    <url_target/>
+  </sys_documentation>
+</record_update>
