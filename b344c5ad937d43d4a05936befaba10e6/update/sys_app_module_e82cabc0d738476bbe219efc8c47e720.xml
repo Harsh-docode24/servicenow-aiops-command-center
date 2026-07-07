@@ -9,7 +9,7 @@
     <link_type>LIST</link_type>
     <name>x_2022283_aiops_0_agent_activity_log</name>
     <order>100</order>
-    <roles>x_2022283_aiops_0.agent_activity_log_user</roles>
+    <roles>x_2022283_aiops_0.agent_activity_log_viewer</roles>
     <title>Agent Activity Logs</title>
   </sys_app_module>
 </record_update>

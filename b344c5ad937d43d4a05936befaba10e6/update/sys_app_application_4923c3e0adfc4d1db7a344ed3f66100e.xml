@@ -10,7 +10,7 @@
     <hint>Agent Activity Log</hint>
     <name/>
     <order>100</order>
-    <roles>x_2022283_aiops_0.agent_activity_log_user</roles>
+    <roles>x_2022283_aiops_0.agent_activity_log_viewer</roles>
     <title>Agent Activity Log</title>
   </sys_app_application>
 </record_update>

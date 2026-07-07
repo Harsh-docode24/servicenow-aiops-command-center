@@ -14,7 +14,7 @@
     <label>Agent Activity Log</label>
     <live_feed_enabled>false</live_feed_enabled>
     <name>x_2022283_aiops_0_agent_activity_log</name>
-    <number_ref category="x_2022283_aiops_0_agent_activity_log" prefix="AAL">32f9e1b391e04db8b96c238f40f0a71a</number_ref>
+    <number_ref category="x_2022283_aiops_0_agent_activity_log" prefix="AGT">bb50beb7e62847a3a2847fc9aab61dac</number_ref>
     <read_access>true</read_access>
     <scriptable_table>false</scriptable_table>
     <super_class/>

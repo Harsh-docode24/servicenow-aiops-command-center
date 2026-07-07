@@ -5,7 +5,7 @@
     <sys_update_name>sys_user_role_74a4a5e6347e4548840193d33901a0be</sys_update_name>
     <assignable_by/>
     <can_delegate>true</can_delegate>
-    <description>Role for accessing Agent Activity Log records</description>
+    <description>Create, read, and write access to Agent Activity Log records (no delete)</description>
     <elevated_privilege>false</elevated_privilege>
     <grantable>true</grantable>
     <name>x_2022283_aiops_0.agent_activity_log_user</name>
