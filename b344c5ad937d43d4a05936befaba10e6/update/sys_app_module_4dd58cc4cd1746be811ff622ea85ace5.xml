@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_app_module">
+  <sys_app_module action="INSERT_OR_UPDATE">
+    <sys_id>4dd58cc4cd1746be811ff622ea85ace5</sys_id>
+    <sys_scope display_value="x_2022283_aiops_0">b344c5ad937d43d4a05936befaba10e6</sys_scope>
+    <sys_update_name>sys_app_module_4dd58cc4cd1746be811ff622ea85ace5</sys_update_name>
+    <active>true</active>
+    <application>d2e9ff77ea484fa49b4de27c9c14daba</application>
+    <hint>View all Resolution Playbook records</hint>
+    <link_type>LIST</link_type>
+    <name>x_2022283_aiops_0_resolution_playbook</name>
+    <order>100</order>
+    <roles>x_2022283_aiops_0.resolution_playbook_user</roles>
+    <title>Resolution Playbooks</title>
+  </sys_app_module>
+</record_update>

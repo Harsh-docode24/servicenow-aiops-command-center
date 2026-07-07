@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_app_module">
+  <sys_app_module action="INSERT_OR_UPDATE">
+    <sys_id>2e05d65f208b497bacb01938a69126a8</sys_id>
+    <sys_scope display_value="x_2022283_aiops_0">b344c5ad937d43d4a05936befaba10e6</sys_scope>
+    <sys_update_name>sys_app_module_2e05d65f208b497bacb01938a69126a8</sys_update_name>
+    <active>true</active>
+    <application>d2e9ff77ea484fa49b4de27c9c14daba</application>
+    <hint>Create a new Resolution Playbook</hint>
+    <link_type>NEW</link_type>
+    <name>x_2022283_aiops_0_resolution_playbook</name>
+    <order>200</order>
+    <roles>x_2022283_aiops_0.resolution_playbook_user</roles>
+    <title>Create New</title>
+  </sys_app_module>
+</record_update>

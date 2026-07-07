@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_documentation">
+  <sys_documentation action="INSERT_OR_UPDATE">
+    <sys_id>c065f0360c1145d68b3f5c78e2f6ce7f</sys_id>
+    <sys_scope display_value="x_2022283_aiops_0">b344c5ad937d43d4a05936befaba10e6</sys_scope>
+    <sys_update_name>sys_documentation_x_2022283_aiops_0_resolution_playbook_steps_en</sys_update_name>
+    <element>steps</element>
+    <help/>
+    <hint>Step-by-step resolution instructions</hint>
+    <label>Steps</label>
+    <language>en</language>
+    <name>x_2022283_aiops_0_resolution_playbook</name>
+    <plural/>
+    <url/>
+    <url_target/>
+  </sys_documentation>
+</record_update>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_number">
+  <sys_number action="INSERT_OR_UPDATE">
+    <sys_id>fcbd784ed05b4f8db32dde4f3645ceed</sys_id>
+    <sys_scope display_value="x_2022283_aiops_0">b344c5ad937d43d4a05936befaba10e6</sys_scope>
+    <sys_update_name>sys_number_fcbd784ed05b4f8db32dde4f3645ceed</sys_update_name>
+    <category>x_2022283_aiops_0_resolution_playbook</category>
+    <maximum_digits>7</maximum_digits>
+    <number>1000</number>
+    <prefix>RPB</prefix>
+  </sys_number>
+</record_update>
