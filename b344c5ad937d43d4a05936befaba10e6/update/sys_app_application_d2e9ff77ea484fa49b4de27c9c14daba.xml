@@ -10,7 +10,7 @@
     <hint>Resolution Playbook</hint>
     <name/>
     <order>100</order>
-    <roles>x_2022283_aiops_0.resolution_playbook_user</roles>
+    <roles>x_2022283_aiops_0.resolution_playbook_viewer</roles>
     <title>Resolution Playbook</title>
   </sys_app_application>
 </record_update>

@@ -9,7 +9,7 @@
     <link_type>LIST</link_type>
     <name>x_2022283_aiops_0_resolution_playbook</name>
     <order>100</order>
-    <roles>x_2022283_aiops_0.resolution_playbook_user</roles>
+    <roles>x_2022283_aiops_0.resolution_playbook_viewer</roles>
     <title>Resolution Playbooks</title>
   </sys_app_module>
 </record_update>

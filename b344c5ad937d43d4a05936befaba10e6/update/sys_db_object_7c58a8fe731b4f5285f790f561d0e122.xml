@@ -14,7 +14,7 @@
     <label>Resolution Playbook</label>
     <live_feed_enabled>false</live_feed_enabled>
     <name>x_2022283_aiops_0_resolution_playbook</name>
-    <number_ref category="x_2022283_aiops_0_resolution_playbook" prefix="RPB">fcbd784ed05b4f8db32dde4f3645ceed</number_ref>
+    <number_ref category="x_2022283_aiops_0_resolution_playbook" prefix="PLB">bb74b187b27742d2b09f1f7795a80d06</number_ref>
     <read_access>true</read_access>
     <scriptable_table>false</scriptable_table>
     <super_class/>

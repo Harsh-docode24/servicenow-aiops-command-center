@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_user_role">
+  <sys_user_role action="INSERT_OR_UPDATE">
+    <sys_id>9e8b69977fdc46ea9472f1ff3e6d2774</sys_id>
+    <sys_scope display_value="x_2022283_aiops_0">b344c5ad937d43d4a05936befaba10e6</sys_scope>
+    <sys_update_name>sys_user_role_9e8b69977fdc46ea9472f1ff3e6d2774</sys_update_name>
+    <assignable_by/>
+    <can_delegate>true</can_delegate>
+    <description>Read-only access to Resolution Playbook records</description>
+    <elevated_privilege>false</elevated_privilege>
+    <grantable>true</grantable>
+    <name>x_2022283_aiops_0.resolution_playbook_viewer</name>
+    <scoped_admin>false</scoped_admin>
+    <suffix>resolution_playbook_viewer</suffix>
+  </sys_user_role>
+</record_update>
