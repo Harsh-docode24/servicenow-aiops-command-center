@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_app_application">
+  <sys_app_application action="INSERT_OR_UPDATE">
+    <sys_id>4923c3e0adfc4d1db7a344ed3f66100e</sys_id>
+    <sys_scope display_value="x_2022283_aiops_0">b344c5ad937d43d4a05936befaba10e6</sys_scope>
+    <sys_update_name>sys_app_application_4923c3e0adfc4d1db7a344ed3f66100e</sys_update_name>
+    <active>true</active>
+    <category/>
+    <description/>
+    <device_type>browser</device_type>
+    <hint>Agent Activity Log</hint>
+    <name/>
+    <order>100</order>
+    <roles>x_2022283_aiops_0.agent_activity_log_user</roles>
+    <title>Agent Activity Log</title>
+  </sys_app_application>
+</record_update>

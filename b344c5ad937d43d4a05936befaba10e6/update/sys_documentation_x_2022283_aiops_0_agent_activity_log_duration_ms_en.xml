@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_documentation">
+  <sys_documentation action="INSERT_OR_UPDATE">
+    <sys_id>4b87cd699e5a4816b48a8520372b8b17</sys_id>
+    <sys_scope display_value="x_2022283_aiops_0">b344c5ad937d43d4a05936befaba10e6</sys_scope>
+    <sys_update_name>sys_documentation_x_2022283_aiops_0_agent_activity_log_duration_ms_en</sys_update_name>
+    <element>duration_ms</element>
+    <help/>
+    <hint>How long the agent action took in milliseconds</hint>
+    <label>Duration (ms)</label>
+    <language>en</language>
+    <name>x_2022283_aiops_0_agent_activity_log</name>
+    <plural/>
+    <url/>
+    <url_target/>
+  </sys_documentation>
+</record_update>

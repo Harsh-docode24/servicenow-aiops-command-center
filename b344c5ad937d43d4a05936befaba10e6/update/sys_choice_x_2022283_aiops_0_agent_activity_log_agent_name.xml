@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+  <sys_choice_set field="agent_name" table="x_2022283_aiops_0_agent_activity_log">
+    <sys_choice action="INSERT_OR_UPDATE">
+      <sys_id>45d1d10c1b574aa984ba2096660a662b</sys_id>
+      <name>x_2022283_aiops_0_agent_activity_log</name>
+      <element>agent_name</element>
+      <label>Detection Agent</label>
+      <value>detection_agent</value>
+      <sequence>100</sequence>
+      <inactive>false</inactive>
+      <inactive_on_update>false</inactive_on_update>
+      <language>en</language>
+    </sys_choice>
+    <sys_choice action="INSERT_OR_UPDATE">
+      <sys_id>fad273694b7f4d529ce1de83d4855ea0</sys_id>
+      <name>x_2022283_aiops_0_agent_activity_log</name>
+      <element>agent_name</element>
+      <label>Diagnosis Agent</label>
+      <value>diagnosis_agent</value>
+      <sequence>200</sequence>
+      <inactive>false</inactive>
+      <inactive_on_update>false</inactive_on_update>
+      <language>en</language>
+    </sys_choice>
+    <sys_choice action="INSERT_OR_UPDATE">
+      <sys_id>b6caafca239f44e6965814419ba8d0bd</sys_id>
+      <name>x_2022283_aiops_0_agent_activity_log</name>
+      <element>agent_name</element>
+      <label>Resolution Agent</label>
+      <value>resolution_agent</value>
+      <sequence>300</sequence>
+      <inactive>false</inactive>
+      <inactive_on_update>false</inactive_on_update>
+      <language>en</language>
+    </sys_choice>
+    <sys_choice action="INSERT_OR_UPDATE">
+      <sys_id>c963d30f6e8c46e783d89110a2b89e58</sys_id>
+      <name>x_2022283_aiops_0_agent_activity_log</name>
+      <element>agent_name</element>
+      <label>Communication Agent</label>
+      <value>communication_agent</value>
+      <sequence>400</sequence>
+      <inactive>false</inactive>
+      <inactive_on_update>false</inactive_on_update>
+      <language>en</language>
+    </sys_choice>
+    <sys_choice_set action="INSERT_OR_UPDATE">
+      <sys_id>a4ceaf649fdb4e9caf793b8d7dc8db37</sys_id>
+      <sys_scope display_value="x_2022283_aiops_0">b344c5ad937d43d4a05936befaba10e6</sys_scope>
+      <name>x_2022283_aiops_0_agent_activity_log</name>
+      <element>agent_name</element>
+    </sys_choice_set>
+  </sys_choice_set>
+</record_update>

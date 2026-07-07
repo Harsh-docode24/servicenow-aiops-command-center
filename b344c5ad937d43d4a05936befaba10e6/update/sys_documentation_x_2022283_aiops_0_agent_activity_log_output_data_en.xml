@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_documentation">
+  <sys_documentation action="INSERT_OR_UPDATE">
+    <sys_id>38fe12fbb0de4cd3992a3eee5778397f</sys_id>
+    <sys_scope display_value="x_2022283_aiops_0">b344c5ad937d43d4a05936befaba10e6</sys_scope>
+    <sys_update_name>sys_documentation_x_2022283_aiops_0_agent_activity_log_output_data_en</sys_update_name>
+    <element>output_data</element>
+    <help/>
+    <hint>Data the agent produced as output (JSON)</hint>
+    <label>Output Data</label>
+    <language>en</language>
+    <name>x_2022283_aiops_0_agent_activity_log</name>
+    <plural/>
+    <url/>
+    <url_target/>
+  </sys_documentation>
+</record_update>
