@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_user_role">
+  <sys_user_role action="INSERT_OR_UPDATE">
+    <sys_id>951de3c1604b4633af5a553d5174dbc8</sys_id>
+    <sys_scope display_value="x_2022283_aiops_0">b344c5ad937d43d4a05936befaba10e6</sys_scope>
+    <sys_update_name>sys_user_role_951de3c1604b4633af5a553d5174dbc8</sys_update_name>
+    <assignable_by/>
+    <can_delegate>true</can_delegate>
+    <description>Create, read, and write access to Health Metric records (no delete)</description>
+    <elevated_privilege>false</elevated_privilege>
+    <grantable>true</grantable>
+    <name>x_2022283_aiops_0.health_metric_user</name>
+    <scoped_admin>false</scoped_admin>
+    <suffix>health_metric_user</suffix>
+  </sys_user_role>
+</record_update>

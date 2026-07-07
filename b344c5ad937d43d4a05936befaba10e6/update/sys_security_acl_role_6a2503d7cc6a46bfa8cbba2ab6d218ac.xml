@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_security_acl_role">
+  <sys_security_acl_role action="INSERT_OR_UPDATE">
+    <sys_id>6a2503d7cc6a46bfa8cbba2ab6d218ac</sys_id>
+    <sys_scope display_value="x_2022283_aiops_0">b344c5ad937d43d4a05936befaba10e6</sys_scope>
+    <sys_update_name>sys_security_acl_role_6a2503d7cc6a46bfa8cbba2ab6d218ac</sys_update_name>
+    <sys_security_acl>3b3d3910363940dda0cc891bb0a0188a</sys_security_acl>
+    <sys_user_role name="x_2022283_aiops_0.health_metric_admin">c01d6b39e63d4850a9085dc337d68db9</sys_user_role>
+  </sys_security_acl_role>
+</record_update>

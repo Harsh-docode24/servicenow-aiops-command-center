@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+  <sys_choice_set field="unit" table="x_2022283_aiops_0_health_metric">
+    <sys_choice action="INSERT_OR_UPDATE">
+      <sys_id>244daf077d454698b9cce3a1a6009f54</sys_id>
+      <name>x_2022283_aiops_0_health_metric</name>
+      <element>unit</element>
+      <label>Percent (%)</label>
+      <value>percent</value>
+      <sequence>100</sequence>
+      <inactive>false</inactive>
+      <inactive_on_update>false</inactive_on_update>
+      <language>en</language>
+    </sys_choice>
+    <sys_choice action="INSERT_OR_UPDATE">
+      <sys_id>861fa334832a4479965639e9c3d62295</sys_id>
+      <name>x_2022283_aiops_0_health_metric</name>
+      <element>unit</element>
+      <label>Milliseconds (ms)</label>
+      <value>milliseconds</value>
+      <sequence>200</sequence>
+      <inactive>false</inactive>
+      <inactive_on_update>false</inactive_on_update>
+      <language>en</language>
+    </sys_choice>
+    <sys_choice action="INSERT_OR_UPDATE">
+      <sys_id>8d4a663b187e4422b71fd510254dfa7b</sys_id>
+      <name>x_2022283_aiops_0_health_metric</name>
+      <element>unit</element>
+      <label>Megabytes (MB)</label>
+      <value>megabytes</value>
+      <sequence>300</sequence>
+      <inactive>false</inactive>
+      <inactive_on_update>false</inactive_on_update>
+      <language>en</language>
+    </sys_choice>
+    <sys_choice action="INSERT_OR_UPDATE">
+      <sys_id>bc80f2c3015c49aa815a15db74c5d498</sys_id>
+      <name>x_2022283_aiops_0_health_metric</name>
+      <element>unit</element>
+      <label>Count</label>
+      <value>count</value>
+      <sequence>400</sequence>
+      <inactive>false</inactive>
+      <inactive_on_update>false</inactive_on_update>
+      <language>en</language>
+    </sys_choice>
+    <sys_choice_set action="INSERT_OR_UPDATE">
+      <sys_id>cff3622d0a4f41c4a5382a1e63d3d826</sys_id>
+      <sys_scope display_value="x_2022283_aiops_0">b344c5ad937d43d4a05936befaba10e6</sys_scope>
+      <name>x_2022283_aiops_0_health_metric</name>
+      <element>unit</element>
+    </sys_choice_set>
+  </sys_choice_set>
+</record_update>

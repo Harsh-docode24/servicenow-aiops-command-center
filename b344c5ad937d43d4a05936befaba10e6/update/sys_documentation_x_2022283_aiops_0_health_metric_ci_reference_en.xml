@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_documentation">
+  <sys_documentation action="INSERT_OR_UPDATE">
+    <sys_id>b09aabbf23334e2cbb76b3443d907faa</sys_id>
+    <sys_scope display_value="x_2022283_aiops_0">b344c5ad937d43d4a05936befaba10e6</sys_scope>
+    <sys_update_name>sys_documentation_x_2022283_aiops_0_health_metric_ci_reference_en</sys_update_name>
+    <element>ci_reference</element>
+    <help/>
+    <hint>The server, application, or device this health metric belongs to</hint>
+    <label>CI Reference</label>
+    <language>en</language>
+    <name>x_2022283_aiops_0_health_metric</name>
+    <plural/>
+    <url/>
+    <url_target/>
+  </sys_documentation>
+</record_update>

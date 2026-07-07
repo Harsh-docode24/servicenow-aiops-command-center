@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_documentation">
+  <sys_documentation action="INSERT_OR_UPDATE">
+    <sys_id>61c4e244aae341ad8cc991ebe67b398c</sys_id>
+    <sys_scope display_value="x_2022283_aiops_0">b344c5ad937d43d4a05936befaba10e6</sys_scope>
+    <sys_update_name>sys_documentation_x_2022283_aiops_0_health_metric_status_en</sys_update_name>
+    <element>status</element>
+    <help/>
+    <hint>Current health status based on the metric value vs threshold</hint>
+    <label>Status</label>
+    <language>en</language>
+    <name>x_2022283_aiops_0_health_metric</name>
+    <plural/>
+    <url/>
+    <url_target/>
+  </sys_documentation>
+</record_update>

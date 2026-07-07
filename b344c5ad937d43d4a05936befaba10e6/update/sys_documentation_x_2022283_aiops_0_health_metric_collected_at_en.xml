@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_documentation">
+  <sys_documentation action="INSERT_OR_UPDATE">
+    <sys_id>7cc1a7bccb46408a938a6627ec6e55a9</sys_id>
+    <sys_scope display_value="x_2022283_aiops_0">b344c5ad937d43d4a05936befaba10e6</sys_scope>
+    <sys_update_name>sys_documentation_x_2022283_aiops_0_health_metric_collected_at_en</sys_update_name>
+    <element>collected_at</element>
+    <help/>
+    <hint>The exact date and time when this metric was collected from the CI</hint>
+    <label>Collected At</label>
+    <language>en</language>
+    <name>x_2022283_aiops_0_health_metric</name>
+    <plural/>
+    <url/>
+    <url_target/>
+  </sys_documentation>
+</record_update>

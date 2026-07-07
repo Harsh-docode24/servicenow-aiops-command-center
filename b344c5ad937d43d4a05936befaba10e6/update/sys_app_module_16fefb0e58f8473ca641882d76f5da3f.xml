@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_app_module">
+  <sys_app_module action="INSERT_OR_UPDATE">
+    <sys_id>16fefb0e58f8473ca641882d76f5da3f</sys_id>
+    <sys_scope display_value="x_2022283_aiops_0">b344c5ad937d43d4a05936befaba10e6</sys_scope>
+    <sys_update_name>sys_app_module_16fefb0e58f8473ca641882d76f5da3f</sys_update_name>
+    <active>true</active>
+    <application>54cd71b1a8594588a5fa36feeee64f83</application>
+    <hint>Create a new Health Metric record</hint>
+    <link_type>NEW</link_type>
+    <name>x_2022283_aiops_0_health_metric</name>
+    <order>200</order>
+    <roles>x_2022283_aiops_0.health_metric_user</roles>
+    <title>Create New</title>
+  </sys_app_module>
+</record_update>

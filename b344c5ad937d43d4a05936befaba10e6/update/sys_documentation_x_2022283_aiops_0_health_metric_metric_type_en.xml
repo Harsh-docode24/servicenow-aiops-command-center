@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_documentation">
+  <sys_documentation action="INSERT_OR_UPDATE">
+    <sys_id>ddf27797fd3547119f8c130742b19b2e</sys_id>
+    <sys_scope display_value="x_2022283_aiops_0">b344c5ad937d43d4a05936befaba10e6</sys_scope>
+    <sys_update_name>sys_documentation_x_2022283_aiops_0_health_metric_metric_type_en</sys_update_name>
+    <element>metric_type</element>
+    <help/>
+    <hint>The type of performance metric being measured</hint>
+    <label>Metric Type</label>
+    <language>en</language>
+    <name>x_2022283_aiops_0_health_metric</name>
+    <plural/>
+    <url/>
+    <url_target/>
+  </sys_documentation>
+</record_update>

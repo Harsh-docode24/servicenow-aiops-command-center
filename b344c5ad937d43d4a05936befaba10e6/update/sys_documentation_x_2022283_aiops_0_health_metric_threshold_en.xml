@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_documentation">
+  <sys_documentation action="INSERT_OR_UPDATE">
+    <sys_id>2cb98073f800445180e53e0e7b227404</sys_id>
+    <sys_scope display_value="x_2022283_aiops_0">b344c5ad937d43d4a05936befaba10e6</sys_scope>
+    <sys_update_name>sys_documentation_x_2022283_aiops_0_health_metric_threshold_en</sys_update_name>
+    <element>threshold</element>
+    <help/>
+    <hint>The alert threshold — if Value exceeds this, an alert should trigger (e.g., 90.0 for 90%)</hint>
+    <label>Threshold</label>
+    <language>en</language>
+    <name>x_2022283_aiops_0_health_metric</name>
+    <plural/>
+    <url/>
+    <url_target/>
+  </sys_documentation>
+</record_update>
