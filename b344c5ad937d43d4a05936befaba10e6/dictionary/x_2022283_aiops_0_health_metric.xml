@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="2f3e87a7c5814f61a70d145665e7a87b" label="Health Metric" name="x_2022283_aiops_0_health_metric" type="collection">
+        <element choice="1" default="normal" hint="Current health status based on the metric value vs threshold" label="Status" max_length="40" name="status" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Normal" sequence="100" value="normal"/>
+                <element inactive_on_update="false" label="Warning" sequence="200" value="warning"/>
+                <element inactive_on_update="false" label="Critical" sequence="300" value="critical"/>
+            </choice>
+        </element>
+        <element hint="The alert threshold — if Value exceeds this, an alert should trigger (e.g., 90.0 for 90%)" label="Threshold" max_length="20" name="threshold" type="decimal"/>
+        <element choice="1" hint="The unit of measurement for this metric" label="Unit" max_length="40" name="unit" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Percent (%)" sequence="100" value="percent"/>
+                <element inactive_on_update="false" label="Milliseconds (ms)" sequence="200" value="milliseconds"/>
+                <element inactive_on_update="false" label="Megabytes (MB)" sequence="300" value="megabytes"/>
+                <element inactive_on_update="false" label="Count" sequence="400" value="count"/>
+            </choice>
+        </element>
+        <element hint="The server, application, or device this health metric belongs to" label="CI Reference" mandatory="true" max_length="32" name="ci_reference" reference="cmdb_ci" type="reference"/>
+        <element hint="The current measured value of this metric (e.g., 85.5 for 85.5% CPU)" label="Value" max_length="20" name="value" type="decimal"/>
+        <element choice="1" hint="The type of performance metric being measured" label="Metric Type" mandatory="true" max_length="40" name="metric_type" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Response Time" sequence="600" value="response_time"/>
+                <element inactive_on_update="false" label="CPU Usage" sequence="100" value="cpu_usage"/>
+                <element inactive_on_update="false" label="Memory Usage" sequence="200" value="memory_usage"/>
+                <element inactive_on_update="false" label="Network Latency" sequence="400" value="network_latency"/>
+                <element inactive_on_update="false" label="Error Rate" sequence="500" value="error_rate"/>
+                <element inactive_on_update="false" label="Disk Usage" sequence="300" value="disk_usage"/>
+            </choice>
+        </element>
+        <element hint="The exact date and time when this metric was collected from the CI" label="Collected At" max_length="40" name="collected_at" type="glide_date_time"/>
+        <index name="index">
+            <element name="ci_reference"/>
+        </index>
+    </element>
+</database>

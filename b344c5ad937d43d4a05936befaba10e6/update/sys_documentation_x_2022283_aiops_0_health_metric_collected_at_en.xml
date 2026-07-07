@@ -1,16 +1,26 @@
-<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_documentation">
-  <sys_documentation action="INSERT_OR_UPDATE">
-    <sys_id>7cc1a7bccb46408a938a6627ec6e55a9</sys_id>
-    <sys_scope display_value="x_2022283_aiops_0">b344c5ad937d43d4a05936befaba10e6</sys_scope>
-    <sys_update_name>sys_documentation_x_2022283_aiops_0_health_metric_collected_at_en</sys_update_name>
-    <element>collected_at</element>
-    <help/>
-    <hint>The exact date and time when this metric was collected from the CI</hint>
-    <label>Collected At</label>
-    <language>en</language>
-    <name>x_2022283_aiops_0_health_metric</name>
-    <plural/>
-    <url/>
-    <url_target/>
-  </sys_documentation>
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_documentation element="collected_at" label="Collected At" language="en" table="x_2022283_aiops_0_health_metric">
+        <sys_documentation action="INSERT_OR_UPDATE">
+            <element>collected_at</element>
+            <help/>
+            <hint>The exact date and time when this metric was collected from the CI</hint>
+            <label>Collected At</label>
+            <language>en</language>
+            <name>x_2022283_aiops_0_health_metric</name>
+            <plural/>
+            <sys_class_name>sys_documentation</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-07-07 02:54:26</sys_created_on>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>Collected At</sys_name>
+            <sys_package display_value="AIOps Command Center" source="x_2022283_aiops_0">b344c5ad937d43d4a05936befaba10e6</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="AIOps Command Center">b344c5ad937d43d4a05936befaba10e6</sys_scope>
+            <sys_update_name>sys_documentation_x_2022283_aiops_0_health_metric_collected_at_en</sys_update_name>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-07-07 02:54:26</sys_updated_on>
+            <url/>
+            <url_target/>
+        </sys_documentation>
+    </sys_documentation>
 </record_update>

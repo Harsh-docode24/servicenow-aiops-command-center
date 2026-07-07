@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="bca7f750ca554ef1a6a4c2e10a9979f6" label="Agent Activity Log" name="x_2022283_aiops_0_agent_activity_log" type="collection">
+        <element choice="1" label="Status" max_length="40" name="status" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Skipped" sequence="400" value="skipped"/>
+                <element inactive_on_update="false" label="In Progress" sequence="300" value="in_progress"/>
+                <element inactive_on_update="false" label="Failed" sequence="200" value="failed"/>
+                <element inactive_on_update="false" label="Success" sequence="100" value="success"/>
+            </choice>
+        </element>
+        <element label="Event Reference" mandatory="true" max_length="32" name="event_reference" reference="x_2022283_aiops_0_aiops_event" type="reference"/>
+        <element hint="Additional notes or reasoning from the agent" label="Notes" max_length="2000" name="notes" type="string"/>
+        <element hint="Data the agent produced as output (JSON)" label="Output Data" max_length="4000" name="output_data" type="string"/>
+        <element label="Related Incident" max_length="32" name="related_incident" reference="incident" type="reference"/>
+        <element choice="1" label="Agent Name" max_length="40" name="agent_name" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Detection Agent" sequence="100" value="detection_agent"/>
+                <element inactive_on_update="false" label="Resolution Agent" sequence="300" value="resolution_agent"/>
+                <element inactive_on_update="false" label="Communication Agent" sequence="400" value="communication_agent"/>
+                <element inactive_on_update="false" label="Diagnosis Agent" sequence="200" value="diagnosis_agent"/>
+            </choice>
+        </element>
+        <element hint="How long the agent action took in milliseconds" label="Duration (ms)" max_length="40" name="duration_ms" type="integer"/>
+        <element hint="Description of what the agent did" label="Action Taken" mandatory="true" max_length="500" name="action_taken" type="string"/>
+        <element default="0" label="Confidence Score" max_length="40" name="confidence_score" type="integer"/>
+        <element hint="Data the agent received as input (JSON)" label="Input Data" max_length="4000" name="input_data" type="string"/>
+        <index name="index">
+            <element name="event_reference"/>
+        </index>
+        <index name="index2">
+            <element name="related_incident"/>
+        </index>
+    </element>
+</database>

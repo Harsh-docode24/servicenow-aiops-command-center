@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="15b3ec6202604a3db269008e8f40042c" label="Correlation Rule" name="x_2022283_aiops_0_correlation_rule" type="collection">
+        <element hint="A unique name for this correlation rule (e.g., Same CI within 5 minutes)" label="Rule Name" mandatory="true" max_length="200" name="rule_name" type="string"/>
+        <element default="true" hint="Set to false to disable this rule without deleting it" label="Active" max_length="40" name="active" type="boolean"/>
+        <element choice="1" hint="The field used to match and group related events together" label="Match Field" mandatory="true" max_length="40" name="match_field" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="CI Name" sequence="100" value="ci_name"/>
+                <element inactive_on_update="false" label="Severity" sequence="300" value="severity"/>
+                <element inactive_on_update="false" label="Source" sequence="200" value="source"/>
+                <element inactive_on_update="false" label="Error Pattern" sequence="400" value="error_pattern"/>
+            </choice>
+        </element>
+        <element default="5" hint="Events occurring within this many minutes of each other will be correlated together" label="Time Window Minutes" mandatory="true" max_length="40" name="time_window_minutes" type="integer"/>
+        <element hint="Explain what this rule does and when events should be correlated" label="Description" max_length="1000" name="description" type="string"/>
+        <element choice="1" hint="How to handle correlated events — group them, count them, or create a single incident" label="Merge Strategy" mandatory="true" max_length="40" name="merge_strategy" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Create Single Merged Event" sequence="300" value="create_single"/>
+                <element inactive_on_update="false" label="Increment Count on Existing" sequence="200" value="increment_count"/>
+                <element inactive_on_update="false" label="Group Under Parent Event" sequence="100" value="group_under_parent"/>
+            </choice>
+        </element>
+        <element default="100" hint="Rule evaluation priority — lower number means higher priority (evaluated first)" label="Priority" max_length="40" name="priority" type="integer"/>
+    </element>
+</database>

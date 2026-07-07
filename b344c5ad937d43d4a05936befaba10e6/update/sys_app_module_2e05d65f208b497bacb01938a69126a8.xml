@@ -1,15 +1,46 @@
-<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_app_module">
-  <sys_app_module action="INSERT_OR_UPDATE">
-    <sys_id>2e05d65f208b497bacb01938a69126a8</sys_id>
-    <sys_scope display_value="x_2022283_aiops_0">b344c5ad937d43d4a05936befaba10e6</sys_scope>
-    <sys_update_name>sys_app_module_2e05d65f208b497bacb01938a69126a8</sys_update_name>
-    <active>true</active>
-    <application>d2e9ff77ea484fa49b4de27c9c14daba</application>
-    <hint>Create a new Resolution Playbook</hint>
-    <link_type>NEW</link_type>
-    <name>x_2022283_aiops_0_resolution_playbook</name>
-    <order>200</order>
-    <roles>x_2022283_aiops_0.resolution_playbook_user</roles>
-    <title>Create New</title>
-  </sys_app_module>
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_app_module">
+    <sys_app_module action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <application display_value="Resolution Playbook">d2e9ff77ea484fa49b4de27c9c14daba</application>
+        <assessment/>
+        <device_type/>
+        <filter/>
+        <hint>Create a new Resolution Playbook</hint>
+        <homepage/>
+        <image/>
+        <link_type>NEW</link_type>
+        <map_page/>
+        <mobile_title/>
+        <mobile_view_name/>
+        <name>x_2022283_aiops_0_resolution_playbook</name>
+        <order>200</order>
+        <override_menu_roles>false</override_menu_roles>
+        <query/>
+        <report/>
+        <require_confirmation>false</require_confirmation>
+        <roles>x_2022283_aiops_0.resolution_playbook_user</roles>
+        <route/>
+        <screen/>
+        <sys_class_name>sys_app_module</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-07-07 02:37:09</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>2e05d65f208b497bacb01938a69126a8</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Create New</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="AIOps Command Center" source="x_2022283_aiops_0">b344c5ad937d43d4a05936befaba10e6</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="AIOps Command Center">b344c5ad937d43d4a05936befaba10e6</sys_scope>
+        <sys_update_name>sys_app_module_2e05d65f208b497bacb01938a69126a8</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-07-07 02:37:09</sys_updated_on>
+        <timeline_page/>
+        <title>Create New</title>
+        <uncancelable>false</uncancelable>
+        <ux_list/>
+        <view_name/>
+        <window_name/>
+    </sys_app_module>
 </record_update>

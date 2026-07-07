@@ -1,16 +1,26 @@
-<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_documentation">
-  <sys_documentation action="INSERT_OR_UPDATE">
-    <sys_id>129d634c457d4bfea21d722208ff426b</sys_id>
-    <sys_scope display_value="x_2022283_aiops_0">b344c5ad937d43d4a05936befaba10e6</sys_scope>
-    <sys_update_name>sys_documentation_x_2022283_aiops_0_agent_activity_log_input_data_en</sys_update_name>
-    <element>input_data</element>
-    <help/>
-    <hint>Data the agent received as input (JSON)</hint>
-    <label>Input Data</label>
-    <language>en</language>
-    <name>x_2022283_aiops_0_agent_activity_log</name>
-    <plural/>
-    <url/>
-    <url_target/>
-  </sys_documentation>
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_documentation element="input_data" label="Input Data" language="en" table="x_2022283_aiops_0_agent_activity_log">
+        <sys_documentation action="INSERT_OR_UPDATE">
+            <element>input_data</element>
+            <help/>
+            <hint>Data the agent received as input (JSON)</hint>
+            <label>Input Data</label>
+            <language>en</language>
+            <name>x_2022283_aiops_0_agent_activity_log</name>
+            <plural/>
+            <sys_class_name>sys_documentation</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-07-07 02:31:17</sys_created_on>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>Input Data</sys_name>
+            <sys_package display_value="AIOps Command Center" source="x_2022283_aiops_0">b344c5ad937d43d4a05936befaba10e6</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="AIOps Command Center">b344c5ad937d43d4a05936befaba10e6</sys_scope>
+            <sys_update_name>sys_documentation_x_2022283_aiops_0_agent_activity_log_input_data_en</sys_update_name>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-07-07 02:31:17</sys_updated_on>
+            <url/>
+            <url_target/>
+        </sys_documentation>
+    </sys_documentation>
 </record_update>
